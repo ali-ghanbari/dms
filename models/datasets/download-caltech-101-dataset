@@ -1,0 +1,7 @@
+#!/bin/bash
+
+wget https://data.caltech.edu/records/mzrjq-6wc02/files/caltech-101.zip?download=1
+mv caltech-101.zip\?download\=1 a.zip
+unzip a.zip
+rm a.zip
+echo 'Dataset downloaded!'
